@@ -14,3 +14,5 @@ void loop()
   digitalWrite(LED_BUILTIN, LOW);
   delay(1000); // Wait for 1000 millisecond(s)
 }
+
+TINKERCAD LINK: https://www.tinkercad.com/things/fJQZ5a6MOOW-26070521305jiya-bhiwagadepractical-7/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard
