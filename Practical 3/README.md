@@ -25,6 +25,13 @@ Features
 Output
 
 The Event Registration Form of SIT Nagpur is displayed successfully.
+## Output
+
+The Event Registration Form is successfully displayed.
+
+## Live Output
+
+[Click here to view Practical 3](https://bhiwagadejiya-lgtm.github.io/Tinkerlab_CS_26070521305/Practical%203/index.html)
 
 Result
 
