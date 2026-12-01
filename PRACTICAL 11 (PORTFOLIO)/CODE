@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The personal portfolio of Jiya Bhiwagade — student, learner and creative thinker.">
+  <title>Jiya Bhiwagade | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="logo" href="#home" aria-label="Jiya home">jiya<span>.</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="active" href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Jiya <span>Bhiwagade</span></h1>
+        <h2>Student <i>•</i> Learner <i>•</i> Creative Thinker</h2>
+        <p class="hero-description">
+          I'm a curious student who enjoys learning new things, exploring technology,
+          and turning ideas into meaningful projects. Welcome to my little corner of the internet.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-outline" href="#contact">Get in touch</a>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="Decorative profile illustration">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="portrait-card photo-card">
+          <img class="profile-photo" src="images/jiya-profile.jpg" alt="Jiya Bhiwagade profile photo">
+        </div>
+        <div class="floating-note note-top"><span>✦</span> Learning every day</div>
+        <div class="floating-note note-bottom">Creativity · Curiosity · Growth</div>
+        <span class="sparkle sparkle-one">✳</span>
+        <span class="sparkle sparkle-two">✦</span>
+      </div>
+    </section>
+
+    <section class="intro-strip">
+      <div class="section-shell strip-inner">
+        <span>Curious mind.</span><span class="strip-dot">✦</span>
+        <span>Creative ideas.</span><span class="strip-dot">✦</span>
+        <span>Always learning.</span>
+      </div>
+    </section>
+
+    <section class="content-section section-shell" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">A QUICK INTRODUCTION</p>
+        <h2>A little <span>about me</span></h2>
+      </div>
+      <div class="about-layout">
+        <div class="about-main">
+          <p class="large-copy">Hi! I'm Jiya — a student with a growing interest in technology, design and creative problem-solving.</p>
+          <p>I enjoy exploring new concepts, practising programming and creating things that are both useful and visually appealing. Every project is a chance to learn something new and improve a little more.</p>
+        </div>
+        <div class="about-facts">
+          <article class="fact-card"><span class="fact-icon">✧</span><div><h3>My approach</h3><p>Stay curious, keep practising and learn by doing.</p></div></article>
+          <article class="fact-card"><span class="fact-icon">⌘</span><div><h3>My interests</h3><p>Technology, web design, programming and presentations.</p></div></article>
+          <article class="fact-card"><span class="fact-icon">♡</span><div><h3>My goal</h3><p>Build skills and create thoughtful digital experiences.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="soft-section" id="projects">
+      <div class="section-shell content-section">
+        <div class="section-heading centered">
+          <p class="eyebrow">WHAT I'VE BEEN EXPLORING</p>
+          <h2>My <span>projects</span></h2>
+          <p class="section-subtitle">A few learning projects and creative activities from my journey.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-visual visual-web"><span class="browser-dots">● ● ●</span><div class="mini-window"><b>my portfolio</b><span></span><span></span><span></span></div></div>
+            <div class="project-info"><p class="project-type">HTML · CSS</p><h3>Personal Portfolio</h3><p>A responsive website to introduce myself, my skills and the work I explore.</p></div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual visual-circuit"><div class="circuit-chip">UNO</div><span class="circuit-line line-a"></span><span class="circuit-line line-b"></span><span class="circuit-node node-a"></span><span class="circuit-node node-b"></span><span class="circuit-node node-c"></span></div>
+            <div class="project-info"><p class="project-type">ARDUINO · TINKERCAD</p><h3>Electronics Practicals</h3><p>Learning circuits, LEDs and sensor-based projects through simulation.</p></div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual visual-slides"><div class="slide-sheet"><small>IDEAS INTO SLIDES</small><strong>Think.<br>Design.<br>Present.</strong><i></i></div></div>
+            <div class="project-info"><p class="project-type">PRESENTATION DESIGN</p><h3>Academic Presentations</h3><p>Organising technical topics into clear, simple and engaging presentations.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section section-shell" id="gallery">
+      <div class="section-heading centered">
+        <p class="eyebrow">MY CREATIVE SIDE</p>
+        <h2>Little things I <span>love creating</span></h2>
+        <p class="section-subtitle">A visual collection of the areas I enjoy exploring.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-tile tile-one"><div class="tile-art art-flowers">✿</div><span>Creative design</span></div>
+        <div class="gallery-tile tile-two"><div class="tile-art art-code">&lt;/&gt;</div><span>Web development</span></div>
+        <div class="gallery-tile tile-three"><div class="tile-art art-ideas">✦</div><span>New ideas</span></div>
+        <div class="gallery-tile tile-four"><div class="tile-art art-learning">Aa</div><span>Learning & growing</span></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-shell contact-inner">
+        <div>
+          <p class="eyebrow">HAVE A PROJECT OR AN IDEA?</p>
+          <h2>Let's make<br><span>something meaningful.</span></h2>
+          <p class="contact-copy">Thanks for visiting my portfolio. I'd be happy to connect, learn and exchange ideas.</p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">✉</div>
+          <h3>Get in touch</h3>
+          <p>Have a question or want to talk about a project?</p>
+          <a class="button button-primary" href="mailto:YOUR_EMAIL@example.com">Say hello <span>↗</span></a>
+          <small>Replace the sample email address with your own before publishing.</small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="section-shell footer-inner">
+      <a class="logo" href="#home">jiya<span>.</span></a>
+      <p>Made with curiosity by Jiya Bhiwagade · © 2026</p>
+      <a class="back-top" href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
