@@ -34,7 +34,3 @@ The project produces the desired output according to the uploaded Arduino progra
 ## 10. Conclusion
 This project helps in understanding Arduino UNO programming, hardware interfacing, and basic electronic control.
 
-  
-**College:** SIT Nagpur  
-**University:** Symbiosis International University  
-**Course:** Compuie
