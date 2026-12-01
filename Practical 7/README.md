@@ -25,12 +25,15 @@ The Arduino UNO executes the uploaded program and controls the connected compone
 ## 6. Output
 The project produces the desired output according to the uploaded Arduino program.
 
+## Tinkercad Link
+https://www.tinkercad.com/things/fJQZ5a6MOOW-26070521305jiya-bhiwagadepractical-7/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard
+
 ## 7. Applications
 - Electronics Projects
 - Automation Systems
 - Robotics
 - Embedded Systems
 
-## 10. Conclusion
+## 8. Conclusion
 This project helps in understanding Arduino UNO programming, hardware interfacing, and basic electronic control.
 
